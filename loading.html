@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading...</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading-body">
+
+<!-- Snowfall -->
+<div class="snow-container"></div>
+
+<div class="loading-card">
+  <p class="loading-text">Okayy baby ji😘</p>
+
+  <div class="loading-bar">
+    <div class="loading-progress" id="progress"></div>
+  </div>
+</div>
+
+<script>
+  const progress = document.getElementById("progress");
+
+  // Animate loading bar
+  setTimeout(() => {
+    progress.style.width = "100%";
+  }, 100);
+
+  // Go to final page
+  setTimeout(() => {
+    window.location.href = "final.html";
+  }, 1600);
+</script>
+
+</body>
+</html>
